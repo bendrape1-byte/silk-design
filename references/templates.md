@@ -2,7 +2,7 @@
 
 23 worked reference compositions built from **this exact toolbox**. Pull one up as a starting
 point: a coherent palette + font + section rhythm + effect set that already hangs together.
-Triggered by `/silk-design Reference7` or "build this like the cream-and-espresso one". A number
+Triggered by `/design-sil Reference7` or "build this like the cream-and-espresso one". A number
 resolves directly; a described mood resolves against the vibe line of each row.
 
 ## The contract — reference, don't clone

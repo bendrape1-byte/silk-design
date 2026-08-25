@@ -1,5 +1,5 @@
 ---
-name: silk-design
+name: design-sil
 description: >-
   Build websites and web UI with smooth, polished, high-end motion by default —
   the buttery feel of premium sites, not static slop. Use when building or
@@ -71,9 +71,9 @@ Each points to a reference file (loaded only when you need it) and/or a drop-in 
 - **The design system** — token architecture, fluid type, `--radius` scale, font pairings + the accent-font slot, full-width wordmarks (`assets/AutoFillText.tsx`), and **10 instant "style" skins** (glass, minimal, neon, elegant, bold…) = swap only card CSS + button CSS + radius + font. → `references/design-system.md`
 - **Page composition** — section archetypes (hero/features/testimonial/pricing/faq/CTA), the canonical section-header pattern, **bento live-widget menu**, navbar archetypes, responsive-padding scale, how to assemble a page. → `references/composition.md`
 
-## Reference a worked example — `/silk-design <name>`
+## Reference a worked example — `/design-sil <name>`
 The catalog carries **23 worked reference compositions** built from this exact toolbox. When the
-user names one (`/silk-design Reference15`, `/silk-design Reference1`, or "build it
+user names one (`/design-sil Reference15`, `/design-sil Reference1`, or "build it
 like the coffee one"), pull it from `references/templates.md` — palette, font, section rhythm, and the signature
 effects it used. A number resolves directly; a described mood resolves against each row's vibe line.
 **A referenced composition is a mood-board + wireframe, not a source file:** take its **skin**

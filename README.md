@@ -1,4 +1,4 @@
-# silk-design
+# design-sil
 
 A Claude Code skill for building web interfaces that move well.
 
@@ -22,10 +22,10 @@ Six sites built with this skill, they are all in German tho:
 ## Install
 
 ```
-git clone https://github.com/bendrape1-byte/silk-design ~/.claude/skills/silk-design
+git clone https://github.com/bendrape1-byte/design-sil ~/.claude/skills/design-sil
 ```
 
-Then ask your coding agent to build a website using the /silk-design skill and give it additional information such as:
+Then ask your coding agent to build a website using the /design-sil skill and give it additional information such as:
 - Who you are (who this website is for)
 - What the use case of the website is
 - Add any additional information, photos or videos for it to use
