@@ -8,17 +8,26 @@ and it tells the agent to reach for them by default rather than only when asked.
 
 ## Results
 
-Six sites built with this skill, they are all in German tho:
+Ten sites built with this skill, they are all in German tho:
 
-[Car-Shop](https://turbo-mottorss.bendrape1.workers.dev/)
+[Car-Shop](https://turbo-mottorss.bendrape1.workers.dev/) 
+
 [Bakery](https://kronberger-website.bendrape1.workers.dev/)
+
 [Car-Shop](https://a-z-autoservice.bendrape1.workers.dev/)
+
 [Physio-Therapy](https://physio-plus.bendrape1.workers.dev/)
+
 [Cafe](https://a-z-autoservice.bendrape1.workers.dev/)
+
 [Physio-Therapy](https://orthotrain-frankfurt.bendrape1.workers.dev/)
+
 [Hair-Salon](https://the-hair-house.bendrape1.workers.dev/)
+
 [Cafe](https://mina-cafe.com/)
+
 [Cafe](https://cafe-opitz.bendrape1.workers.dev/)
+
 [Cafe](https://uni-cafe.bendrape1.workers.dev/)
 
 ## Install
