@@ -10,14 +10,16 @@ and it tells the agent to reach for them by default rather than only when asked.
 
 Six sites built with this skill, they are all in German tho:
 
-- [The Hair House](https://the-hair-house.bendrape1.workers.dev/), hair studio for women
-- [Kronberger](https://kronberger-website.bendrape1.workers.dev/), bakery
-- [The Coffee Club 29](https://coffee-club29.bendrape1.workers.dev/), café
-- [Mina](https://mina-cafe.com/), café
-- [Café OPITZ im Goethehaus](https://cafe-opitz.bendrape1.workers.dev/), café
-- [Oeffner Media](https://www.oeffnermedia.com/), Social Media Agency
-- [Orthotrain](https://orthotrain-frankfurt.bendrape1.workers.dev/), Physio-Therapy
-- [F-Studios](https://f-studios-six.vercel.app/), Nail Studio
+[Car-Shop](https://turbo-mottorss.bendrape1.workers.dev/)
+[Bakery](https://kronberger-website.bendrape1.workers.dev/)
+[Car-Shop](https://a-z-autoservice.bendrape1.workers.dev/)
+[Physio-Therapy](https://physio-plus.bendrape1.workers.dev/)
+[Cafe](https://a-z-autoservice.bendrape1.workers.dev/)
+[Physio-Therapy](https://orthotrain-frankfurt.bendrape1.workers.dev/)
+[Hair-Salon](https://the-hair-house.bendrape1.workers.dev/)
+[Cafe](https://mina-cafe.com/)
+[Cafe](https://cafe-opitz.bendrape1.workers.dev/)
+[Cafe](https://uni-cafe.bendrape1.workers.dev/)
 
 ## Install
 
